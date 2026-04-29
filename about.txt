@@ -1,0 +1,18 @@
+new inventions or ideas logs:
+
+1. first time knowed about the string module which have diff and many imp things
+2. first time got to know about a empty string for password didnt thought about it before
+4. random has both choice and shuffle too!!
+5. meet_criteria variable was false in line 22 as coz in line 21 as of starting pwd is empty
+6. meet_criteria is flase thats why while not is used to make it true (but why use while not in this case, why not only while)
+7. any empty string returns false and (if variable: ) if conds are empty means is say true
+8. (if not cond: ) runs this block only if cond is false (Coz Sometimes we want to act when something is missing, empty, or not yet satisfied.)
+9. meet_criteria is false in line 22 coz At this point in the program, the password is still empty (pwd = "").
+It doesn’t have a number yet (has_number = False),It doesn’t have a special character yet (has_special = False), It doesn’t meet the user’s requirements yet.
+10. 
+
+error log:
+
+1. I cant just make the variables of letters, numbers and special_chars, a list variable and work random on it 
+it will give me output but without any shuffle and if use random.shuffle it will give none (idk why)
+
